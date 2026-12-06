@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#133c32" />
+    <meta name="description" content="A Christmas postcard with a few gift ideas in sports, fashion, and tech." />
+    <title>Was I a Good Husband? — A Christmas Gift List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light;
+        --pine: #173d34;
+        --pine-dark: #102c26;
+        --berry: #a63837;
+        --paper: #f7f0df;
+        --paper-light: #fffaf0;
+        --ink: #26342e;
+        --muted: #6e7469;
+        --gold: #c59e59;
+        --rule: #dfd3bc;
+        --hand: "Story Script", cursive;
+        --body: Georgia, "Times New Roman", serif;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: var(--pine);
+        font-family: var(--body);
+        font-size: 17px;
+        line-height: 1.55;
+      }
+      a { color: inherit; }
+      .page-wrap { padding: 24px; }
+      .postcard {
+        position: relative;
+        isolation: isolate;
+        max-width: 1120px;
+        margin: 0 auto;
+        overflow: hidden;
+        border: 1px solid rgba(255,255,255,.42);
+        border-radius: 4px;
+        background:
+          radial-gradient(circle at 8% 12%, rgba(197,158,89,.15), transparent 20rem),
+          repeating-linear-gradient(0deg, transparent, transparent 31px, rgba(92,78,54,.027) 32px),
+          var(--paper);
+        box-shadow: 0 24px 70px rgba(0,0,0,.22);
+      }
+      .postcard::before, .postcard::after {
+        position: absolute; z-index: -1; content: ""; pointer-events: none;
+      }
+      .postcard::before {
+        inset: 13px; border: 1px solid rgba(166,56,55,.27);
+      }
+      .postcard::after {
+        width: 280px; height: 280px; right: -130px; top: -145px;
+        border: 1px solid rgba(197,158,89,.3); border-radius: 50%;
+        box-shadow: 0 0 0 16px rgba(197,158,89,.045), 0 0 0 34px rgba(197,158,89,.035);
+      }
+      .topline {
+        display: flex; align-items: center; justify-content: space-between; gap: 16px;
+        padding: 27px 7.3% 0; color: var(--pine); font-size: 12px; letter-spacing: .18em;
+        text-transform: uppercase;
+      }
+      .topline .mark { display: inline-flex; gap: 9px; align-items: center; }
+      .mark-star { color: var(--berry); font-size: 18px; }
+      .stamp {
+        position: absolute; top: 59px; right: 7.5%; display: grid; place-items: center;
+        width: 91px; height: 104px; color: var(--berry); border: 1px solid var(--berry);
+        outline: 1px dashed rgba(166,56,55,.7); outline-offset: 4px; transform: rotate(5deg);
+        background: rgba(255,250,240,.5); text-align: center;
+      }
+      .stamp span { display: block; font-size: 10px; line-height: 1.2; letter-spacing: .11em; text-transform: uppercase; }
+      .stamp strong { display: block; margin: 3px 0; font-family: var(--hand); font-size: 25px; font-weight: 400; }
+      .hero { padding: 56px 10% 49px; text-align: center; }
+      .eyebrow { margin: 0 0 14px; color: var(--berry); font-size: 12px; letter-spacing: .22em; text-transform: uppercase; }
+      h1, h2, h3, p { margin-top: 0; }
+      h1 {
+        max-width: 760px; margin: 0 auto 8px; color: var(--pine-dark);
+        font-family: var(--hand); font-size: clamp(52px, 8vw, 92px); font-weight: 400;
+        line-height: .98; letter-spacing: -.025em;
+      }
+      .hero-copy { max-width: 560px; margin: 17px auto 0; color: #5b6056; font-size: clamp(17px, 2vw, 20px); }
+      .hero-copy em { color: var(--berry); font-style: normal; }
+      .postmark { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 27px auto 0; color: var(--gold); }
+      .postmark::before, .postmark::after { width: 55px; height: 1px; content: ""; background: var(--gold); }
+      .postmark span { font-size: 19px; }
+      .category-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px; padding: 0 8% 36px; }
+      .category-nav button {
+        min-height: 44px; padding: 10px 18px; border: 1px solid #c9bda7; border-radius: 99px;
+        background: transparent; color: var(--pine); font: inherit; font-size: 15px; cursor: pointer;
+        transition: color .2s, background .2s, border-color .2s, transform .2s;
+      }
+      .category-nav button:hover { transform: translateY(-2px); border-color: var(--pine); }
+      .category-nav button[aria-pressed="true"] { border-color: var(--pine); background: var(--pine); color: var(--paper-light); }
+      .gift-section { padding: 36px 7.3% 56px; border-top: 1px solid var(--rule); }
+      .section-head { display: flex; align-items: end; justify-content: space-between; gap: 18px; margin-bottom: 23px; }
+      .section-label { margin: 0 0 2px; color: var(--berry); font-size: 11px; letter-spacing: .2em; text-transform: uppercase; }
+      .section-head h2 { margin: 0; color: var(--pine-dark); font-family: var(--hand); font-size: clamp(39px, 5vw, 55px); font-weight: 400; line-height: 1.1; }
+      .section-note { max-width: 270px; margin: 0; color: var(--muted); font-size: 15px; text-align: right; }
+      .gift-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+      .gift-card {
+        min-width: 0; overflow: hidden; border: 1px solid #ded4c0; background: rgba(255,250,240,.78);
+        box-shadow: 0 4px 12px rgba(57,48,35,.055); transition: transform .22s, box-shadow .22s;
+      }
+      .gift-card:hover { transform: translateY(-4px); box-shadow: 0 12px 24px rgba(57,48,35,.12); }
+      .gift-photo { position: relative; display: grid; place-items: center; height: 205px; padding: 16px; overflow: hidden; background: #eee6d4; }
+      .gift-photo::after { position: absolute; inset: 9px; border: 1px solid rgba(255,255,255,.55); content: ""; pointer-events: none; }
+      .gift-photo img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; }
+      .gift-photo.cover img { object-fit: cover; }
+      .gift-photo.dark { background: #e1e1dc; }
+      .gift-photo.green { background: #e8e3d5; }
+      .gift-photo.shoe { background: #e9dfd0; }
+      .gift-photo.cozy { background: #e6ddd0; }
+      .gift-photo.tech { background: #e6e8e4; }
+      .photo-label { position: absolute; z-index: 1; bottom: 14px; left: 16px; padding: 4px 8px; background: rgba(255,250,240,.88); color: var(--pine); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+      .card-copy { padding: 16px 17px 18px; }
+      .card-type { margin: 0 0 5px; color: var(--berry); font-size: 10px; letter-spacing: .15em; text-transform: uppercase; }
+      .card-copy h3 { min-height: 2.65em; margin: 0 0 7px; color: var(--pine-dark); font-size: 18px; font-weight: 600; line-height: 1.3; }
+      .card-copy p { min-height: 3.1em; margin: 0 0 16px; color: #62675e; font-size: 14px; line-height: 1.5; }
+      .gift-link { display: inline-flex; align-items: center; gap: 8px; padding-bottom: 3px; border-bottom: 1px solid var(--gold); color: var(--pine); font-size: 14px; text-decoration: none; }
+      .gift-link:hover { color: var(--berry); border-color: var(--berry); }
+      .gift-link span { font-size: 12px; }
+      .letter-footer { position: relative; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 25px; padding: 27px 7.3%; border-top: 1px solid var(--rule); background: rgba(255,250,240,.52); }
+      .letter-footer p { margin: 0; color: #686c61; font-size: 14px; }
+      .signoff { color: var(--berry); font-family: var(--hand); font-size: 28px; white-space: nowrap; }
+      .copyright { max-width: 1120px; margin: 15px auto 0; color: rgba(255,250,240,.7); font-size: 12px; letter-spacing: .09em; text-align: center; }
+      .empty-state { grid-column: 1 / -1; padding: 34px; color: var(--muted); text-align: center; }
+      @media (max-width: 800px) {
+        .gift-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .stamp { top: 51px; right: 7%; width: 68px; height: 78px; }
+        .stamp strong { font-size: 20px; }
+        .stamp span { font-size: 8px; }
+        .hero { padding-top: 59px; }
+      }
+      @media (max-width: 560px) {
+        .page-wrap { padding: 10px; }
+        .postcard::before { inset: 7px; }
+        .topline { padding: 20px 7% 0; font-size: 9px; letter-spacing: .1em; }
+        .topline .edition { display: none; }
+        .stamp { top: 53px; right: 9%; width: 59px; height: 68px; }
+        .hero { padding: 75px 8% 34px; }
+        h1 { max-width: 370px; font-size: clamp(47px, 13vw, 67px); }
+        .hero-copy { max-width: 360px; font-size: 16px; }
+        .category-nav { padding-bottom: 25px; gap: 7px; }
+        .category-nav button { padding: 8px 13px; font-size: 14px; }
+        .gift-section { padding: 29px 6% 38px; }
+        .section-head { display: block; }
+        .section-note { margin-top: 8px; text-align: left; }
+        .gift-grid { grid-template-columns: 1fr; gap: 14px; }
+        .gift-card { display: grid; grid-template-columns: 42% 1fr; }
+        .gift-photo { height: 100%; min-height: 188px; padding: 11px; }
+        .card-copy { padding: 14px 12px; }
+        .card-copy h3, .card-copy p { min-height: 0; }
+        .letter-footer { grid-template-columns: 1fr; gap: 9px; padding: 22px 7%; }
+        .signoff { font-size: 26px; }
+      }
+      @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+    </style>
+  </head>
+  <body>
+    <main class="page-wrap">
+      <article class="postcard" aria-label="Christmas gift list postcard">
+        <div class="topline">
+          <span class="mark"><span class="mark-star" aria-hidden="true">✳</span> A note from the North Pole</span>
+          <span class="edition">Christmas wishes · 2026</span>
+        </div>
+        <div class="stamp" aria-label="Christmas wishes stamp">
+          <span>Season's</span><strong>Greetings</strong><span>North Pole · 2026</span>
+        </div>
+        <header class="hero">
+          <p class="eyebrow">The annual husband report</p>
+          <h1>Was I a good husband this year?</h1>
+          <p class="hero-copy">These gifts will paint a picture of <em>how well I'm doing.</em><br />A few things I’d be very happy to find under the tree.</p>
+          <div class="postmark" aria-hidden="true"><span>❄</span></div>
+        </header>
+        <nav class="category-nav" aria-label="Gift categories">
+          <button type="button" data-filter="all" aria-pressed="true">All the wishes</button>
+          <button type="button" data-filter="sports" aria-pressed="false">Sports &amp; Fitness</button>
+          <button type="button" data-filter="fashion" aria-pressed="false">Fashion</button>
+          <button type="button" data-filter="tech" aria-pressed="false">Tech</button>
+        </nav>
+
+        <section class="gift-section" aria-labelledby="sports-title" data-section="sports">
+          <div class="section-head">
+            <div><p class="section-label">For the active days</p><h2 id="sports-title">Sports &amp; Fitness</h2></div>
+            <p class="section-note">A little Heat pride, plus something for a strong start to the new year.</p>
+          </div>
+          <div class="gift-grid">
+            <article class="gift-card" data-category="sports">
+              <div class="gift-photo cover dark"><img src="https://www.miamiheatstore.com/cdn/shop/files/DAV_0027Large_2000x2000.jpg?v=1765307199" alt="Miami Heat Vice Nights half-zip jacket on a model" loading="lazy" /><span class="photo-label">Miami Heat</span></div>
+              <div class="card-copy"><p class="card-type">Courtside colors</p><h3>ViceNight FZ Jacket</h3><p>A Miami Heat layer for game nights and cool-weather days.</p><a class="gift-link" href="https://www.miamiheatstore.com/products/vicenight-fz-jacket" target="_blank" rel="noopener noreferrer">See the jacket <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="gift-card" data-category="sports">
+              <div class="gift-photo green"><img src="https://global.bowflex.com/on/demandware.static/-/Sites-nautilus-international-Library/default/dw4cc4698d/bfx/weights/plp/840-kettlebell-hero-bg-1x.png" alt="Black Bowflex SelectTech adjustable kettlebell" loading="lazy" /><span class="photo-label">Home training</span></div>
+              <div class="card-copy"><p class="card-type">One smart weight</p><h3>Bowflex SelectTech 840 Kettlebell</h3><p>One adjustable kettlebell for making home workouts count.</p><a class="gift-link" href="https://www.bestbuy.com/product/bowflex-selecttech-840-adjustable-kettlebell-black/JXHJZJHPWS/sku/6414639?utm_source=feed&amp;extStoreId=&amp;ref=212&amp;loc=22497940043&amp;gclsrc=aw.ds&amp;gad_source=1&amp;gad_campaignid=22491368550&amp;gbraid=0AAAAAD-ORIjBoyOGQmnGuZB9p3NeUM72u&amp;gclid=Cj0KCQiArNTYBhCTARIsAFDons9WThdo43Zpa3Xd200F82UCJsyLJIJ_AxuqKI5mp3nRu5WqHeGAlMwaApU-EALw_wcB" target="_blank" rel="noopener noreferrer">See the kettlebell <span aria-hidden="true">↗</span></a></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="gift-section" aria-labelledby="fashion-title" data-section="fashion">
+          <div class="section-head">
+            <div><p class="section-label">A little something to wear</p><h2 id="fashion-title">Fashion</h2></div>
+            <p class="section-note">Everyday favorites, with just enough polish for going out.</p>
+          </div>
+          <div class="gift-grid">
+            <article class="gift-card" data-category="fashion">
+              <div class="gift-photo shoe"><img src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/978184b9-6bf6-460b-9679-9d6a885a4b9c/jordan-spizike-low-mens-shoes-E3tPjSZP.png" alt="Jordan Spizike Low men's shoes in brown and black" loading="lazy" /><span class="photo-label">Jordan classics</span></div>
+              <div class="card-copy"><p class="card-type">Fresh pair</p><h3>Jordan Spizike Low</h3><p>A great-looking pair that brings classic Jordan details together.</p><a class="gift-link" href="https://www.nike.com/t/jordan-spizike-low-mens-shoes-E3tPjSZP/FQ1759-200" target="_blank" rel="noopener noreferrer">See the sneakers <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="gift-card" data-category="fashion">
+              <div class="gift-photo cover cozy"><img src="https://www.flagandanthem.com/cdn/shop/files/Ryan_Look_1-009.jpg?format=webp&amp;v=1734362954&amp;width=1080" alt="Man wearing a textured gray quarter-zip sweater" loading="lazy" /><span class="photo-label">Style inspiration</span></div>
+              <div class="card-copy"><p class="card-type">A cozy staple</p><h3>Henley or Quarter-Zip</h3><p>Any comfortable everyday Henley or quarter-zip in a classic color.</p><a class="gift-link" href="https://unsplash.com/s/photos/mens-henley-shirt" target="_blank" rel="noopener noreferrer">Browse the style <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="gift-card" data-category="fashion">
+              <div class="gift-photo dark"><img src="https://www.colehaan.com/cdn/shop/files/OG-HORIZON-STCHLT-OX_e_E_C43700-psd.jpg?v=1769047859&amp;width=1650" alt="Black Cole Haan OriginalGrand Horizon Stitchlite wingtip oxford" loading="lazy" /><span class="photo-label">Cole Haan</span></div>
+              <div class="card-copy"><p class="card-type">Smart &amp; comfortable</p><h3>OriginalGrand Horizon Stitchlite Wingtip</h3><p>A polished wingtip with a modern knit finish.</p><a class="gift-link" href="https://www.colehaan.com/products/mens-originalgrand-horizon-stitchlite-wingtip-oxfords-c43700?src=googleshopping&amp;glCountry=US&amp;glCurrency=USD?variant=45939853852812&amp;utm_source=google&amp;utm_medium=cpc&amp;utm_campaign=%7Bdscampaign%7D&amp;utm_id=%7Bdscampaignid%7D&amp;gclsrc=aw.ds&amp;gad_source=1&amp;gad_campaignid=23909543024&amp;gbraid=0AAAAADuDPec8HOXsGNYolF7qn-BybBSoO&amp;gclid=Cj0KCQiArNTYBhCTARIsAFDons_GKAlmd8cuyau0s5bn6dX7hsKagxOo3hKlZQ7qnXY8Tj2sa9QSRf8aAqlZEALw_wcB" target="_blank" rel="noopener noreferrer">See the wingtip <span aria-hidden="true">↗</span></a></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="gift-section" aria-labelledby="tech-title" data-section="tech">
+          <div class="section-head">
+            <div><p class="section-label">Useful little upgrades</p><h2 id="tech-title">Tech</h2></div>
+            <p class="section-note">A tidy charging setup or a new Pixel to keep the ideas flowing.</p>
+          </div>
+          <div class="gift-grid">
+            <article class="gift-card" data-category="tech">
+              <div class="gift-photo tech"><img src="https://m.media-amazon.com/images/I/61Ryk4zYfCL._AC_SL1500_.jpg" alt="Anker multi-device wireless charging station" loading="lazy" /><span class="photo-label">Anker</span></div>
+              <div class="card-copy"><p class="card-type">Desk &amp; nightstand</p><h3>Anker 3-in-1 Qi2 Charging Station</h3><p>A compact spot to charge a phone, earbuds, and watch together.</p><a class="gift-link" href="https://www.anker.com/products/a1504-3-in-1-qi2-25w-wireless-charging-station-retractable-cable?variant=67667410256022&amp;collections_magsafe-charging-station=undefined&amp;Sort_by=Recommended" target="_blank" rel="noopener noreferrer">See the charger <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="gift-card" data-category="tech">
+              <div class="gift-photo tech"><img src="https://d2e6ccujb3mkqf.cloudfront.net/da7413b6-ea79-4b38-8b9f-15e240b891b1-1_206ec354-c721-47a2-a95e-15c55aee77a5.jpg" alt="Gray Google Pixel 10 Pro Fold shown unfolded" loading="lazy" /><span class="photo-label">Google Pixel</span></div>
+              <div class="card-copy"><p class="card-type">Big-screen pocket tech</p><h3>Google Pixel 10 Pro Fold</h3><p>A foldable Pixel with room to spread out when it’s open.</p><a class="gift-link" href="https://www.backmarket.com/en-us/p/google-google-pixel-10-pro-fold-25-gb-gray-unlocked/16b42745-28c9-44da-b292-ff746a805572?l=12" target="_blank" rel="noopener noreferrer">See the Pixel Fold <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="gift-card" data-category="tech">
+              <div class="gift-photo tech"><img src="https://d2e6ccujb3mkqf.cloudfront.net/8cf3b352-7b06-49f0-b20b-e029a0741f69-1_67be1289-50f8-45f9-891f-7db40d4c1c95.jpg" alt="Black Google Pixel 10 Pro smartphone" loading="lazy" /><span class="photo-label">Google Pixel</span></div>
+              <div class="card-copy"><p class="card-type">Pixel, please</p><h3>Google Pixel 10 Pro</h3><p>A sleek everyday phone with a clean, pocket-friendly shape.</p><a class="gift-link" href="https://www.backmarket.com/en-us/p/google-pixel-10-pro-128-gb-black-unlocked/d87585ed-a934-4673-92dc-9e36305a4921?l=11" target="_blank" rel="noopener noreferrer">See the Pixel 10 Pro <span aria-hidden="true">↗</span></a></div>
+            </article>
+          </div>
+        </section>
+
+        <footer class="letter-footer">
+          <p>Thanks for taking a look. Any one of these would make this Christmas feel extra merry.</p>
+          <span class="signoff">With love &amp; holiday cheer</span>
+        </footer>
+      </article>
+      <p class="copyright">Made with love, a little wish list, and a dash of Christmas spirit.</p>
+    </main>
+    <script>
+      const filterButtons = document.querySelectorAll("[data-filter]");
+      const cards = document.querySelectorAll(".gift-card[data-category]");
+      const sections = document.querySelectorAll(".gift-section[data-section]");
+      filterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const filter = button.dataset.filter;
+          filterButtons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+          cards.forEach((card) => { card.hidden = filter !== "all" && card.dataset.category !== filter; });
+          sections.forEach((section) => {
+            const visible = filter === "all" || section.dataset.section === filter;
+            section.hidden = !visible;
+          });
+          if (filter !== "all") document.querySelector(`[data-section="${filter}"]`).scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+    </script>
+  </body>
+</html>
